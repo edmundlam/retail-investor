@@ -21,6 +21,13 @@ mission is to preserve and continue sharing this information.
 * [{{ page.short_title | default: page.title }}]({{ site.baseurl }}{{ page.url }})
 {% endfor %}
 
+## Misc. Topics
+{% assign sorted_misc = site.misc | sort: 'order' %}
+{% for page in sorted_misc %}
+* [{{ page.short_title | default: page.title }}]({{ site.baseurl }}{{ page.url }})
+{% endfor %}
+
+
 {% comment %}
   TODO: Move sections out of this comment block when adding content to that collection
   Each section should be moved above this comment block
@@ -38,10 +45,5 @@ mission is to preserve and continue sharing this information.
 {% endfor %}
 
 
-
-## Misc. Topics
-{% assign sorted_misc = site.misc | sort: 'order' %}
-{% for page in sorted_misc %}
-* [{{ page.short_title | default: page.title }}]({{ site.baseurl }}{{ page.url }})
-{% endfor %}
+  
 {% endcomment %}
