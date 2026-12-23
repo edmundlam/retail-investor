@@ -76,4 +76,6 @@ The source for market data on US Options is [888Options](https://www.optionseduc
 
 Tax treatments for Canadians is discussed by [T. Censnick]({{ site.baseurl }}/images/TaxOptions.jpg), published in the Globe & Mail, by [TaxTips.ca](https://www.taxtips.ca/personaltax/investing/taxtreatment/options.htm){:target="_blank"}, by [AdjustedCostBase.ca](https://www.adjustedcostbase.ca/blog/adjusted-cost-base-and-capital-gains-for-stock-options/){:target="_blank"}, and on the [Montreal Exchange](http://www.m-x.ca/f_publications_en/brochure_fiscalite_kpmg_en.pdf){:target="_blank"}<!-- TODO: External PDF links - verify links still work --> where options are traded.
 
+> **Editorial reference:** [Worked Canadian options tax examples](https://mycostbase.ca/blog/adjusted-cost-base-options-canada/) cover exercise, assignment and expiry for listed options on capital account.
+
 A comprehensive list of [56 strategies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3247865){:target="_blank"}. <!-- TODO: External SSRN paper - verify link still works -->
